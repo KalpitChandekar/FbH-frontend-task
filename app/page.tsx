@@ -12,11 +12,11 @@ import Footer from "../src/components/Footer";
 
 export default function Home() {
   return (
-    <div className="min-h-screen flex flex-col">
+    <main className="min-h-screen">
       <Header />
-      {/* <HeroSection />
+      <HeroSection />
 
-      <main className="max-w-[1200px] mx-auto w-full px-4">
+      <section className="max-w-7xl mx-auto w-full md:px-8 px-4 space-y-16 mb-16">
         <StatisticsSection />
         <AboutSection />
         <PartnersSection />
@@ -25,9 +25,9 @@ export default function Home() {
         <ActivitiesSection />
         <TestimonialsSection />
         <CaseStudiesSection />
-      </main>
+      </section>
 
-      <Footer /> */}
-    </div>
+      <Footer />
+    </main>
   );
 }
