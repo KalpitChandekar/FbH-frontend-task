@@ -1,4 +1,3 @@
-import { Box } from "@mui/material";
 import Header from "../src/components/Header";
 import HeroSection from "../src/components/HeroSection";
 import StatisticsSection from "../src/components/StatisticsSection";
@@ -13,10 +12,11 @@ import Footer from "../src/components/Footer";
 
 export default function Home() {
   return (
-    <Box sx={{ minHeight: "100vh" }}>
+    <div className="min-h-screen flex flex-col">
       <Header />
-      <HeroSection />
-      <Box sx={{ maxWidth: "1200px", mx: "auto" }}>
+      {/* <HeroSection />
+
+      <main className="max-w-[1200px] mx-auto w-full px-4">
         <StatisticsSection />
         <AboutSection />
         <PartnersSection />
@@ -25,8 +25,9 @@ export default function Home() {
         <ActivitiesSection />
         <TestimonialsSection />
         <CaseStudiesSection />
-      </Box>
-      <Footer />
-    </Box>
+      </main>
+
+      <Footer /> */}
+    </div>
   );
 }
