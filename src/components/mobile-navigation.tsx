@@ -75,19 +75,21 @@ export function MobileNavigation() {
 
       {/* Drawer */}
       <div
-        className={`min-h-screen fixed top-0 right-0 w-full bg-white z-50 shadow-xl transform transition-transform duration-300 ease-in-out ${
+        className={`h-screen overflow-y-scroll fixed top-0 right-0 w-full bg-white z-50 shadow-xl transform transition-transform duration-300 ease-in-out ${
           mobileMenuOpen ? "translate-x-0" : "translate-x-full"
         } ${isClosing ? "translate-x-full" : ""}`}
       >
         <div className="flex flex-col h-full">
           {/* Header with close button */}
-          <div className="flex justify-between items-center p-4 border-b border-gray-200">
-            <div className="flex items-center">
-              <div className="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-3">
-                <span className="text-green-600 font-bold">F</span>
-              </div>
-              <span className="font-semibold">Forests by heartfulness</span>
-            </div>
+          <div className="flex justify-between items-center p-4 border-b border-gray-200 h-16">
+            {/* Logo */}
+            <Image
+              src="/images/logo3.png"
+              alt="logo"
+              width={57}
+              height={46}
+              priority
+            />
             <button
               onClick={handleClose}
               className="p-1 rounded-md hover:bg-gray-100 transition-colors"
